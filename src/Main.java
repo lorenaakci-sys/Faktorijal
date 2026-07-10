@@ -3,10 +3,10 @@ public class Main {
         int broj = 7;
         int faktorijal = 1;
 
-        for ( int i = 1; i <= 7; i++) {
+        for ( int i = 7; i >= 1; i--) {
             faktorijal = faktorijal * i;
         }
 
-        System.out.println("7! = " + faktorijal);
+        System.out.println( broj + "! = " + faktorijal );
     }
 }
