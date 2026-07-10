@@ -3,7 +3,7 @@ public class Main {
         int broj = 7;
         int faktorijal = 1;
 
-        for ( int i = 7; i >= 1; i--) {
+        for ( int i = 1; i <= broj; i++) {
             faktorijal = faktorijal * i;
         }
 
